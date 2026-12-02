@@ -1,5 +1,5 @@
 ---
-title: "Outputs"
+title: "Research"
 subtitle: "Everything STITCH publishes, in the open whenever we can."
 bibliography: data/publications.bib
 nocite: "@*"

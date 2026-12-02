@@ -4,14 +4,14 @@
 - title: "Getting the data in place"
   when: "Year 1"
   status: done
-  text: "Secured access to large-scale contribution data and expanded it with a second delivery covering 2023–2025."
+  text: "Secured funding and access to large-scale contribution data and expanded it with a second delivery covering 2023–2025. 🙏 Elsevier team"
   link: news/2026-02-17-CredIT.qmd
-- title: "How work is divided across disciplines"
+- title: "Getting started"
   when: "Year 1"
   status: done
-  text: "A first map of who does what in research teams, using contribution statements across fields."
-  link: https://doi.org/10.5281/zenodo.18324546
-- title: "Looking at gender in the scientific workforce"
+  text: "A first team meeting to distribute tasks and design joint studies across team members."
+  link: news/2026-04-28-kickingoff-the-project.qmd
+- title: "Profiling sc"
   when: "Year 1"
   status: done
   text: "Thirty years of women in Spanish science, as a baseline for the inequality studies."
