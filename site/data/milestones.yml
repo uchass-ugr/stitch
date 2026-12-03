@@ -11,27 +11,26 @@
   status: done
   text: "A first team meeting to distribute tasks and design joint studies across team members."
   link: news/2026-04-28-kickingoff-the-project.qmd
-- title: "Profiling sc"
+- title: "First dashboards exploring data"
   when: "Year 1"
-  status: done
-  text: "Thirty years of women in Spanish science, as a baseline for the inequality studies."
-  link: https://doi.org/10.3989/redc.2025.4.1767
-- title: "Types of team organization"
-  when: "Year 2"
+  text: "Local journals, gender assignment and contribution data, on it! 🏗️"
   status: ongoing
-  text: "Grouping teams by how they divide labour, and asking what explains the differences."
-- title: "How teams change over time"
+- title: "Understanding factors affecting contribution statements"
+  when: "Year 2"
+  text: "Exploring geographical, team size and gender differences"
+  status: next
+- title: "The integration of local researchers in international networks"
   when: "Year 2"
   status: next
-  text: "Extending the analysis beyond the original data to follow teams and roles over time."
-- title: "Inequalities inside teams"
+  text: "Exploring the capacity of local researchers to lead international research."
+- title: "A taxonomy of teams"
   when: "Year 2–3"
   status: next
-  text: "Who gets which role, and how gender, geography and mobility shape it."
-- title: "Open data and code"
+  text: "Grouping teams by how they divide labour, and asking what explains the differences."
+- title: "Dissemination"
   when: "Year 3"
   status: next
-  text: "Replication packages and shareable derived data, archived with DOIs."
+  text: "Launch of the STITCH podcast and announcing exhibition piece."
 - title: "Talking to evaluators and policy-makers"
   when: "Year 3"
   status: next

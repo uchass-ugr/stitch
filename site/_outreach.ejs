@@ -1,0 +1,24 @@
+<%
+// Plural labels for the filter buttons. A category not listed here is shown as written.
+const plural = { Talk: "Talks", Dashboard: "Dashboards", Podcast: "Podcasts", Workshop: "Workshops" };
+const catsOf = (it) => it.categories || [];
+const cats = [...new Set(items.flatMap(catsOf))];
+%>
+<div class="ofilter" role="group" aria-label="Filter by type">
+<div class="ofilter-lab">Show</div>
+<button type="button" class="ochip is-on" data-f="all" aria-pressed="true">All (<%= items.length %>)</button>
+<% for (const c of cats) { %>
+<button type="button" class="ochip" data-f="<%= c %>" aria-pressed="false"><%= plural[c] || c %> (<%= items.filter(i => catsOf(i).includes(c)).length %>)</button>
+<% } %>
+</div>
+<div class="ogrid">
+<% for (const it of items) { %>
+<article class="ocard" data-cat="<%= catsOf(it).join('|') %>">
+<% if (catsOf(it).length) { %><span class="kicker"><%= catsOf(it)[0] %></span><% } %>
+<p class="ocard-title"><% if (it.path) { %><a href="<%- it.path %>"><%= it.title %></a><% } else { %><%= it.title %><% } %></p>
+<div class="ocard-meta"><% if (it.venue) { %><%= it.venue %> · <% } %><%= it.date %></div>
+<% if (it.description) { %><p class="ocard-desc"><%= it.description %></p><% } %>
+<% if (it.path) { %><a class="ocard-link" href="<%- it.path %>"><%= it.link || "More" %> →</a><% } %>
+</article>
+<% } %>
+</div>
