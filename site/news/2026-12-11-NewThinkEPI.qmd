@@ -4,7 +4,7 @@ date: 2026-12-11
 categories: [Research]
 ---
 
-Nicolás Robinson-García y Daniel Torres-Salinas publicaron el pasado 9 de noviembre un nuevo ThinkEPI a través del foro IWETEL.
+[Nicolás Robinson-García](https://uchass.ugr.es/miembro/nicolas-robinson-garcia/) y [Daniel Torres-Salinas](https://uchass.ugr.es/miembro/daniel-torres-salinas/) publicaron el pasado 9 de noviembre un **nuevo ThinkEPI** a través del foro IWETEL.
 
 En esta pequeña publicación ambos autores reflexionan sobre cómo la IA generativa está transformando la producción, comunicación y evaluación del conocimiento científico, planteando la necesidad de repensar los sistemas de gestión de la ciencia desde una perspectiva a medio y largo plazo, más allá de las respuestas inmediatas a los problemas derivado del uso de esta tecnología.
 
@@ -55,19 +55,21 @@ Todo esto tiene implicaciones muy importantes para un sistema que está en refor
 
 **Referencias**
 
-Anderson, Martin (28 de octubre, 2026). “The Rise of the Lone Scientist Under Agentic AI”. Unite.AI https://www.unite.ai/the-rise-of-the-lone-scientist-under-agentic-ai/
+**Anderson, Martin** (28 de octubre, 2026). “The Rise of the Lone Scientist Under Agentic AI”. Unite.AI <https://www.unite.ai/the-rise-of-the-lone-scientist-under-agentic-ai/>
 
-Chang, Kenneth; Roberts, Siobhan (6 de octubre, 2026). “OpenAI Releases Findings on 377 Math Problems, Further Roiling Field”. The New York Times. https://www.nytimes.com/2026/10/06/science/openai-math-problems.html
+**Chang, Kenneth; Roberts, Siobhan** (6 de octubre, 2026). “OpenAI Releases Findings on 377 Math Problems, Further Roiling Field”. The New York Times. <https://www.nytimes.com/2026/10/06/science/openai-math-problems.html>
 
-EU Science & Innovation. (2026, octubre 1). Science, research and innovation performance of the EU 2026 (Morning sessions) \[Video recording\]. https://www.youtube.com/watch?v=dmtMoMwEN3o
+**EU Science & Innovation.** (2026, octubre 1). Science, research and innovation performance of the EU 2026 (Morning sessions) \[Video recording\]. <https://www.youtube.com/watch?v=dmtMoMwEN3o>
 
-González-Salmón, Elvira; Di Césare, Victoria; Xiao, Aoxia; Robinson-Garcia, Nicolas (2026). “Beyond authorship: Analyzing disciplinary differences of contribution statements using the CRediT taxonomy”. Scientometrics, 131, 1415-1436. https://doi.org/10.1007/s11192-026-05582-5
+**González-Salmón, Elvira; Di Césare, Victoria; Xiao, Aoxia; Robinson-Garcia, Nicolas** (2026). “Beyond authorship: Analyzing disciplinary differences of contribution statements using the CRediT taxonomy”. Scientometrics, 131, 1415-1436. [\<https://doi.org/10.1007/s11192-026-05582-5\>](https://doi.org/10.1007/s11192-026-05582-5)
 
-Grove, Jack (2026, abril 27). “Research funders ‘flooded with AI-assisted applications’”. Times Higher Education (THE). https://www.timeshighereducation.com/news/research-funders-flooded-ai-assisted-applications
+**Grove, Jack** (2026, abril 27). “Research funders ‘flooded with AI-assisted applications’”. Times Higher Education (THE). <https://www.timeshighereducation.com/news/research-funders-flooded-ai-assisted-applications>
 
-OpenAI (26 de octubre, 2026). Colaborar con las comunidades académicas para construir conocimiento científico. https://openai.com/es-419/index/building-scientific-understanding-with-academic-communities/?st_source=ai_mode
+**OpenAI** (26 de octubre, 2026). Colaborar con las comunidades académicas para construir conocimiento científico. <https://openai.com/es-419/index/building-scientific-understanding-with-academic-communities/?st_source=ai_mode>
 
-Pérez Colomé, Jordi (10 de febrero, 2023). “‘No estoy como una chota, Pedro Sánchez tiene barba’. La inteligencia artificial de Bing pierde los papeles”. El País. https://elpais.com/tecnologia/2023-02-10/no-estoy-como-una-chota-pedro-sanchez-tiene-barba-pruebo-la-nueva-inteligencia-artifical-de-microsoft-y-pierde-los-papeles.html
+**Pérez Colomé, Jordi** (10 de febrero, 2023). “‘No estoy como una chota, Pedro Sánchez tiene barba’. La inteligencia artificial de Bing pierde los papeles”. El País. <https://elpais.com/tecnologia/2023-02-10/no-estoy-como-una-chota-pedro-sanchez-tiene-barba-pruebo-la-nueva-inteligencia-artifical-de-microsoft-y-pierde-los-papeles.html>
 
-Rees, Geraint; Wilsdon, James (2026). “Could agentic AI topple grant-funding systems?” Nature, 652(8112), 1119-1121. https://doi.org/10.1038/d41586-026-01297-y
+**Rees, Geraint; Wilsdon, James** (2026). “Could agentic AI topple grant-funding systems?” Nature, 652(8112), 1119-1121. <https://doi.org/10.1038/d41586-026-01297-y>
+
+\[1\] Increíble la herramienta de Deep Review de Google: [https://research.google/deepreview/](https://research.google/deepreview/%5D)
 ::::
