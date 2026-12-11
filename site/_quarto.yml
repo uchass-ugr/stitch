@@ -17,9 +17,9 @@ website:
         href: project.qmd
       - text: "The Team"
         href: team.qmd
-      - text: "Outputs"
+      - text: "Research"
         href: outputs.qmd
-      - text: "Outreach"
+      - text: "Engagement"
         href: outreach.qmd
       - text: "News"
         href: news.qmd

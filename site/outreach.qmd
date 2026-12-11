@@ -3,7 +3,23 @@ title: "Outreach"
 subtitle: "Talks, media, podcasts and conversations beyond the journal page."
 listing:
   contents: data/outreach.yml
-  template: _item.ejs
+  template: _outreach.ejs
   sort: "date desc"
   date-format: "MMMM YYYY"
+  page-size: 1000
 ---
+
+```{=html}
+<script>
+// Filter buttons: show only the cards of the chosen type
+document.addEventListener("DOMContentLoaded", () => {
+  const chips = [...document.querySelectorAll(".ochip")];
+  const cards = [...document.querySelectorAll(".ocard")];
+  chips.forEach(chip => chip.addEventListener("click", () => {
+    const f = chip.dataset.f;
+    chips.forEach(c => { const on = c === chip; c.classList.toggle("is-on", on); c.setAttribute("aria-pressed", on); });
+    cards.forEach(card => { card.hidden = f !== "all" && !card.dataset.cat.split("|").includes(f); });
+  }));
+});
+</script>
+```

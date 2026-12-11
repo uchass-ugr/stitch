@@ -1,11 +1,30 @@
-# Outreach: talks, media coverage, podcasts, workshops (newest first).
+# OUTREACH: talks, media coverage, dashboards, podcasts, workshops.
+# Add new items at the top; the page sorts them by date anyway.
+#
+# categories: use EXACTLY one of these words (a new word creates a new filter button):
+#   Talk · Media · Dashboard · Podcast · Workshop
+#
+# Fields:
+#   title        required
+#   categories   required, e.g. [Talk]
+#   date         required, YYYY-MM-DD
+#   venue        where it happened or was published (optional)
+#   description  one or two sentences (optional)
+#   path         link to the video, article, slides or dashboard (optional)
+#   link         text of that link, e.g. "Watch the video" (optional, default "More")
+
 - title: "Internal work dynamics in science"
   categories: [Talk]
-  venue: "IPP-CSIC, Madrid"
   date: 2025-12-10
+  venue: "IPP-CSIC, Madrid"
+  description: "Nicolás Robinson-García presents STITCH and its first results on how research teams divide their work."
   path: https://www.youtube.com/watch?v=Gerxxe_WXds
+  link: "Watch the video"
+
 - title: "Nature on how teams split the work"
   categories: [Media]
-  venue: "Nature"
   date: 2025-12-01
+  venue: "Nature"
+  description: "Coverage in Nature of research on contribution statements and the division of labour in science."
   path: https://www.nature.com/articles/d41586-025-03860-5
+  link: "Read the piece"

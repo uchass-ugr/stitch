@@ -249,3 +249,22 @@ figure img, .figure-img { border-radius: 10px; }
 .quarto-title-meta-heading { font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--needle); }
 .quarto-title-meta-contents { font-weight: 600; }
 .quarto-title .description { font-size: 1.15rem; color: var(--needle); }
+// ---------- OUTREACH: filter buttons + card grid ----------
+.ofilter { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem;
+  padding-bottom: 1.2rem; border-bottom: 2px dashed var(--cobalt); margin-top: 1rem; }
+.ofilter-lab { font-size: .85rem; color: var(--needle); margin-right: .3rem; }
+.ochip { font: 600 .85rem/1 $font-family-sans-serif; min-height: 44px; padding: 0 1.3rem;
+  border: 2px solid var(--cobalt); border-radius: 999px; background: #fff; color: var(--cobalt);
+  cursor: pointer; transition: background .15s, color .15s; }
+.ochip:hover { background: var(--cobalt-2); }
+.ochip.is-on { background: var(--cobalt); color: #fff; }
+.ochip:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.ogrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.8rem; margin-top: 1.8rem; }
+.ocard { border-top: 3px solid var(--ink); padding-top: .9rem; }
+.ocard[hidden] { display: none; }
+.ocard-title { font-size: 1.15rem; font-weight: 800; line-height: 1.25; margin: 0 0 .35rem; letter-spacing: -.01em; }
+.ocard-title a { color: var(--ink); text-decoration: none; font-weight: inherit !important; }
+.ocard-title a:hover { color: var(--cobalt); }
+.ocard-meta { font-size: .8rem; color: var(--needle); margin-bottom: .5rem; }
+.ocard-desc { font-size: .95rem; line-height: 1.5; color: #3a3d42; margin: 0 0 .6rem; }
+.ocard-link { font-size: .8rem; font-weight: 700; text-decoration: none; }
