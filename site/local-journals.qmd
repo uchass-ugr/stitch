@@ -42,7 +42,7 @@ toc: false
 
 <iframe
   id="local-journals-dashboard"
-  src="https://angelagpa.shinyapps.io/Local_Journals_Explorer/"
+  src="https://angelagpa.shinyapps.io/LocalJournalExplorer/"
   title="Local Journals Explorer"
   allowfullscreen>
 </iframe>
