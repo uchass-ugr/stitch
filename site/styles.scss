@@ -268,3 +268,25 @@ figure img, .figure-img { border-radius: 10px; }
 .ocard-meta { font-size: .8rem; color: var(--needle); margin-bottom: .5rem; }
 .ocard-desc { font-size: .95rem; line-height: 1.5; color: #3a3d42; margin: 0 0 .6rem; }
 .ocard-link { font-size: .8rem; font-weight: 700; text-decoration: none; }
+
+// ---------- OUTREACH: card thumbnails ----------
+
+.ocard-image-link {
+  display: block;
+  margin: .6rem 0 .9rem;
+}
+
+.ocard-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  transition: opacity .2s;
+}
+
+.ocard-image-link:hover .ocard-image {
+  opacity: .85;
+}
