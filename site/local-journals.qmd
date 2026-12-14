@@ -1,0 +1,49 @@
+
+---
+title: "Local Journals Explorer"
+page-layout: custom
+toc: false
+---
+
+```{=html}
+<style>
+#quarto-content {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+
+#quarto-content main {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+
+#title-block-header {
+  display: none;
+}
+
+#local-journals-dashboard {
+  display: block;
+  width: 100%;
+  height: calc(100dvh - 100px);
+  min-height: 500px;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-footer {
+  display: none;
+}
+</style>
+
+<iframe
+  id="local-journals-dashboard"
+  src="https://angelagpa.shinyapps.io/Local_Journals_Explorer/"
+  title="Local Journals Explorer"
+  allowfullscreen>
+</iframe>
+```
