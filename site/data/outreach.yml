@@ -12,7 +12,14 @@
 #   description  one or two sentences (optional)
 #   path         link to the video, article, slides or dashboard (optional)
 #   link         text of that link, e.g. "Watch the video" (optional, default "More")
-
+- title: "Local Journals Explorer"
+  categories: [Dashboard]
+  date: 2026-12-14
+  venue: "Interactive research tool"
+  description: "Explore the geographical distribution and visibility of local journals in international scientific databases from three different locality perspectives."
+  image: "assets/img/local-journals.png"
+  path: "local-journals.html"
+  link: "View dashboard"
 - title: "Internal work dynamics in science"
   categories: [Talk]
   date: 2025-12-10
