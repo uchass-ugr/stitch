@@ -15,6 +15,14 @@ const cats = [...new Set(items.flatMap(catsOf))];
 <% for (const it of items) { %>
 <article class="ocard" data-cat="<%= catsOf(it).join('|') %>">
 <% if (catsOf(it).length) { %><span class="kicker"><%= catsOf(it)[0] %></span><% } %>
+<% if (it.image) { %>
+  <a href="<%= it.path %>" class="ocard-image-link">
+    <img class="ocard-image"
+         src="<%= it.image %>"
+         alt="<%= it.title %>"
+         loading="lazy">
+  </a>
+<% } %>
 <p class="ocard-title"><% if (it.path) { %><a href="<%- it.path %>"><%= it.title %></a><% } else { %><%= it.title %><% } %></p>
 <div class="ocard-meta"><% if (it.venue) { %><%= it.venue %> · <% } %><%= it.date %></div>
 <% if (it.description) { %><p class="ocard-desc"><%= it.description %></p><% } %>
