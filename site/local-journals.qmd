@@ -35,9 +35,7 @@ toc: false
   padding: 0;
 }
 
-.nav-footer {
-  display: none;
-}
+
 </style>
 
 <iframe
