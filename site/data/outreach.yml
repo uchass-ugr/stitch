@@ -20,6 +20,15 @@
   image: "assets/img/local-journals.png"
   path: "local-journals.html"
   link: "View dashboard"
+
+- title: "Why local research is hard to identify and reward"
+  categories: [Media]
+  date: 2026-12-11
+  venue: "LSE Impact Blog"
+  description: "Victoria Di Césare and Nicolas Robinson-Garcia discuss how research evaluations tend to conflate local research with Global South science."
+  path: "https://blogs.lse.ac.uk/impactofsocialsciences/2026/12/11/why-local-research-is-hard-to-identify-and-reward/"
+  link: "Read the piece"
+
 - title: "Internal work dynamics in science"
   categories: [Talk]
   date: 2025-12-10
